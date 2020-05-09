@@ -17,7 +17,7 @@
 | 19  |LX |[ɫ]  |
 | 20  |WX |[ʊ] in diphthongs
 | 21  |YX |[ɪ] in diphthongs
-| 22  |WH |
+| 22  |WH |longer [w]; never produced
 | 23  |R  |[ɹ̠]?	|
 | 24  |L  |[l]	|
 | 25  |W  |/w/	|
@@ -41,8 +41,8 @@
 | 43  |*  |[ʃ] as part of /tʃ/
 | 44  |J  |[d] as part of /dʒ/
 | 45  |*  |[ʒ] as part of /dʒ/
-| 46  |*  |
-| 47  |*  |
+| 46  |*  |never produced
+| 47  |*  |never produced
 | 48  |EY |/eɪ/	|
 | 49  |AY |/aɪ/	|
 | 50  |OY |/ɔɪ/	|
