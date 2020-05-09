@@ -8,35 +8,35 @@
 | 10  |AH |[ʌ]	|
 | 11  |AO |[ɔ]	|
 | 12  |UH |[ʊ]	|
-| 13  |AX |/ə/	|
+| 13  |AX |[ə]	|
 | 14  |IX |shorter [ɪ]
 | 15  |ER |[ɜ]	|
 | 16  |UX |[u]	|
 | 17  |OH |[o]	|
 | 18  |RX |[ɹ]? |
 | 19  |LX |[ɫ]  |
-| 20  |WX |[ʊ] in diphthongs
-| 21  |YX |[ɪ] in diphthongs
+| 20  |WX |short [ʊ] in diphthongs
+| 21  |YX |short [ɪ] in diphthongs
 | 22  |WH |longer [w]; never produced
 | 23  |R  |[ɹ̠]?	|
 | 24  |L  |[l]	|
-| 25  |W  |/w/	|
-| 26  |Y  |/j/	|
-| 27  |M  |/m/	|
-| 28  |N  |/n/	|
-| 29  |NX |/ŋ/	|
+| 25  |W  |[w]	|
+| 26  |Y  |[j]	|
+| 27  |M  |[m]	|
+| 28  |N  |[n]	|
+| 29  |NX |[ŋ]	|
 | 30  |DX |[ɾ]  |
 | 31  |Q  |[ʔ]  |
-| 32  |S  |/s/	|
-| 33  |SH |/ʃ/	|
-| 34  |F  |/f/	|
-| 35  |TH |/θ/	|
+| 32  |S  |[s]	|
+| 33  |SH |[ʃ]	|
+| 34  |F  |[f]	|
+| 35  |TH |[θ]	|
 | 36  |/H |[ç]	|
 | 37  |/X |[h]  |
-| 38  |Z  |/z/	|
-| 39  |ZH |/ʒ/	|
-| 40  |V  |/v/	|
-| 41  |DH |/ð/	|
+| 38  |Z  |[z]	|
+| 39  |ZH |[ʒ]	|
+| 40  |V  |[v]	|
+| 41  |DH |[ð]	|
 | 42  |CH |[t] as part of /tʃ/
 | 43  |*  |[ʃ] as part of /tʃ/
 | 44  |J  |[d] as part of /dʒ/
